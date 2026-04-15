@@ -1,0 +1,12 @@
+{
+  "programs": [
+    { "title": "Canva Pro", "platform": "Web", "description": "Diseño premium para IES Marc Ferrer.", "badge": "EDU", "start": "2026", "end": "Estudios", "link": "https://www.canva.com/es_es/educacion/" }
+  ],
+  "pages": [
+    { "title": "GitHub Student Pack", "platform": "Web", "description": "Azure y herramientas Pro gratis.", "badge": "PACK", "start": "Activo", "end": "Anual", "link": "https://education.github.com/pack" }
+  ],
+  "ai": [
+    { "title": "Leonardo.ai", "platform": "Web", "description": "IA de imagen (150 tokens diarios).", "badge": "IMAGEN", "start": "Diario", "end": "24h", "link": "https://leonardo.ai/" },
+    { "title": "Luma Dream Machine", "platform": "Web", "description": "Vídeo de alta fidelidad.", "badge": "VÍDEO", "start": "Gratis", "end": "30 Gen", "link": "https://lumalabs.ai/" }
+  ]
+}
