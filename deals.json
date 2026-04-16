@@ -1,4 +1,8 @@
 {
+  "custom_games": [
+    { "title": "Legend of Keepers", "platform": "Steam", "description": "¡GRATIS AHORA! Reclámalo en Steam.", "badge": "100% FREE", "start": "Hoy", "end": "Limitado", "link": "https://store.steampowered.com/app/978520/Legend_of_Keepers_Career_of_a_Dungeon_Manager/" },
+    { "title": "Uncanny Tales", "platform": "Steam", "description": "Juego de terror gratis por tiempo limitado.", "badge": "100% FREE", "start": "Hoy", "end": "20 Abril", "link": "https://store.steampowered.com/app/2816310/Uncanny_Tales_Cold_Road/" }
+  ],
   "programs": [
     { "title": "Canva Pro", "platform": "Web", "description": "Diseño premium para IES Marc Ferrer.", "badge": "EDU", "start": "2026", "end": "Estudios", "link": "https://www.canva.com/es_es/educacion/" }
   ],
@@ -6,7 +10,6 @@
     { "title": "GitHub Student Pack", "platform": "Web", "description": "Azure y herramientas Pro gratis.", "badge": "PACK", "start": "Activo", "end": "Anual", "link": "https://education.github.com/pack" }
   ],
   "ai": [
-    { "title": "Leonardo.ai", "platform": "Web", "description": "IA de imagen (150 tokens diarios).", "badge": "IMAGEN", "start": "Diario", "end": "24h", "link": "https://leonardo.ai/" },
-    { "title": "Luma Dream Machine", "platform": "Web", "description": "Vídeo de alta fidelidad.", "badge": "VÍDEO", "start": "Gratis", "end": "30 Gen", "link": "https://lumalabs.ai/" }
+    { "title": "Leonardo.ai", "platform": "Web", "description": "IA de imagen (150 tokens diarios).", "badge": "IMAGEN", "start": "Diario", "end": "24h", "link": "https://leonardo.ai/" }
   ]
 }
